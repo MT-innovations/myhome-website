@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Home App Privacy</title>
+<link rel="canonical" href="https://myhomeapp.family/privacy/">
+<link rel="icon" href="/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7ecec);--soft:light-dark(#5b6168,#9aa6a8);--teal:light-dark(#0b5d63,#5fc2c8);--rule:light-dark(#e3e6e8,#22302f);--card:light-dark(#f3f7f7,#122022)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1{font:400 clamp(32px,6vw,46px)/1.08 "Libre Caslon Text",Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h2{font:400 24px/1.2 "Libre Caslon Text",Georgia,serif;margin:44px 0 10px;color:var(--teal);text-wrap:balance}
+p,li{max-width:68ch}
+.meta{color:var(--soft);font-size:14px;margin:0 0 26px}
+.back{display:inline-block;margin:0 0 22px;color:var(--teal);text-decoration:none;font-size:14px}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+.scroll a{flex:none;color:var(--teal);text-decoration:none;font-size:14px;padding:8px 12px;border:1px solid var(--rule);border-radius:999px}
+.scroll a:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0}
+.sum div{background:var(--card);border-radius:14px;padding:18px}
+.sum b{display:block;font-size:15px;margin-bottom:6px}
+.sum ul{margin:0;padding-left:18px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 10px 10px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+a{color:var(--teal)}
+.mail{font-weight:600;white-space:nowrap}
+.box{border:1px solid var(--teal);border-radius:14px;padding:18px 20px;margin:16px 0}
+html{scroll-padding-top:20px}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="/">← My Home App</a>
+<h1>My Home App privacy policy</h1>
+<p class="meta">Effective 5 December 2026 · Published by MT-Innovations</p>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#summary">Summary</a><a href="#collect">What we collect</a><a href="#ai">Photo recognition</a><a href="#share">Who sees it</a><a href="#permissions">Permissions</a><a href="#delete-account">Delete your data</a><a href="#contact">Contact</a>
+</nav>
+
+<p id="summary">My Home App helps a family organize their home: shopping lists, reminders, bills, expenses, meals, documents, warranties and where things are kept. Most of what you enter stays on your phone. Things you choose to share with your family are stored in Google's cloud (Firebase) so every family member's phone stays up to date. We don't sell your data, show ads, or track you across other apps.</p>
+
+<div class="sum">
+<div><b>Stays on your phone only</b><ul><li>My Notes (private notes)</li><li>Door lock photos</li><li>Find It items set to "Only me"</li><li>Parking spots you don't share</li><li>Full-size photos</li><li>Settings and background photo</li><li>Your phone calendar, unless you share an event</li></ul></div>
+<div><b>Shared with your family through Firebase</b><ul><li>To-Do, Reminders, Events</li><li>Bills, Expenses, Warranty</li><li>Home Care, Home Info</li><li>Find It items you share (with a small photo)</li><li>Parking spots you choose to share</li><li>Documents you share</li><li>Meals, Chores, money-saved records</li></ul></div>
+</div>
+
+<h2 id="collect">What we collect and why</h2>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why</th><th>Where it's kept</th></tr></thead>
+<tbody>
+<tr><td>Your name, Google email address and account ID</td><td>To sign you in with Google, show your name to your family, and send and accept family invitations</td><td>Firebase Authentication and Firestore (Google Cloud)</td></tr>
+<tr><td>Items you add to shared sections</td><td>To keep your family's lists and reminders in sync on every member's phone</td><td>Your phone, and your family's space in Firestore</td></tr>
+<tr><td>Small photo previews of shared items (up to 480 pixels)</td><td>So family members can recognize shared items, such as where something is kept</td><td>Your family's space in Firestore</td></tr>
+<tr><td>Full photos, receipts and PDFs</td><td>To show them to you</td><td>Your phone only</td></tr>
+<tr><td>Location, only when you tap "I parked here"</td><td>To save where your car is and give you walking directions</td><td>Your phone, and Firestore only if you share the spot</td></tr>
+<tr><td>Documents: name, holder, number, expiry date and an optional photo</td><td>To remind you before passports, licenses and insurance expire</td><td>Your phone, and your family's space in Firestore unless you choose "Only me"</td></tr>
+<tr><td>Calendar events, only ones you tap Share on</td><td>To add an event from your phone's calendar to your family's events. Calendar sync itself happens on your phone.</td><td>Your phone, and your family's space in Firestore for shared events</td></tr>
+<tr><td>Crash reports and anonymous usage counts</td><td>To find and fix crashes, and to see which sections and features get used (Firebase Crashlytics and Google Analytics for Firebase). They contain technical details such as phone model and app version, never your lists, photos, notes or family names. The advertising ID isn't collected.</td><td>Google</td></tr>
+<tr><td>Technical checks</td><td>To make sure requests come from the genuine app (Firebase App Check, Google Play Integrity)</td><td>Google</td></tr>
+</tbody>
+</table>
+<p>If Android backup is turned on in your phone's settings, Android may save a copy of the app's data, including items that otherwise stay on your phone, in your own Google account, so you can restore it on a new phone. That copy is managed by Google under your account; we can't see it. You can turn it off in your phone's backup settings.</p>
+<p>We don't use advertising tools or the advertising ID, and we don't collect contacts, messages, call logs or browsing history.</p>
+
+<h2 id="ai">Photo recognition with Google Gemini</h2>
+<p>When you're online and "Smart photo recognition" is on, photos you add in Find It, receipts and documents are sent to Google Gemini (through Firebase AI Logic) to recognize objects and read text such as totals and dates. The photo is used only to produce that answer, and the result is saved in the app. The app uses Google's paid Gemini service, under which Google does not use your content to improve its products.</p>
+<p>The same service answers <b>Ask My Home</b> questions and plans meals. When you ask a question, the question and a short summary of your family's information in the app (lists, dates, places and amounts) are sent to answer it. My Notes are never included, and document numbers are shortened to their last 4 characters. Fridge photos for the meal planner and document photos are handled like other photos.</p>
+<p>You can turn this off any time in Settings → Smart photo recognition. The app then recognizes photos on your phone only, and nothing is sent.</p>
+
+<h2 id="share">Who can see your data</h2>
+<ul>
+<li><b>Your family:</b> only the people you or your family owner invite by Gmail can see shared items. You can share a parking spot or Find It item with selected members only, or keep it to yourself.</li>
+<li><b>Google:</b> stores and processes the data as our service provider (Firebase, Google Cloud and Gemini), under Google's terms and security.</li>
+<li><b>Nobody else.</b> We don't sell or rent your data, or share it for advertising. We'd disclose data only if required by law.</li>
+</ul>
+<p>Data is encrypted in transit (HTTPS) and stored by Google with encryption at rest.</p>
+
+<h2 id="permissions">Phone permissions</h2>
+<table class="stack">
+<thead><tr><th>Permission</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td>Camera</td><td>Taking photos of items, receipts, documents, your fridge for meal ideas and your parking spot</td></tr>
+<tr><td>Microphone</td><td>Voice typing and voice search, through your phone's speech recognition</td></tr>
+<tr><td>Location</td><td>Saving where you parked, only when you tap "I parked here"</td></tr>
+<tr><td>Notifications, alarms</td><td>Reminders, bill and expiry alerts</td></tr>
+<tr><td>Calendar</td><td>Only if you turn on calendar sync in Events: adding family events to your phone's calendar and showing your calendar's events in the app</td></tr>
+<tr><td>Fingerprint or face unlock</td><td>Locking My Notes. Handled by your phone; the app never receives your fingerprint or face data.</td></tr>
+</tbody>
+</table>
+
+<h2 id="delete-account">Delete your account and data</h2>
+<div class="box">
+<p><b>In the app:</b> open Settings → Privacy → <b>Delete my account and data</b>, then confirm. This immediately deletes your account, your family membership, and everything the app keeps on your phone. If you own the family, the family and everything shared in it are deleted for all members.</p>
+<p><b>Without the app:</b> email <span class="mail">mt8innovations@gmail.com</span> from the Gmail address you use in the app, with the subject "Delete my account". We'll delete your account and data within 30 days and confirm by email.</p>
+</div>
+<p id="delete-data"><b>Delete some of your data, keeping your account:</b> in My Home App, open any item (a list entry, photo, reminder, expense and so on) and delete it, or swipe it away. Deleting a shared item removes it from your family's phones and from Google's cloud within seconds. To delete a whole category, for example all your photos or all your expenses, email <span class="mail">mt8innovations@gmail.com</span> from the Gmail you use in the app, saying which data to delete; we'll delete it within 30 days and confirm by email.</p>
+<p>Uninstalling the app removes the data on your phone but not what's shared with your family. Use one of the options above to delete that too. Google may keep backup copies for a short time before they're erased.</p>
+
+<h2>Children</h2>
+<p>The app is meant for adults managing a household. It isn't directed at children under 13, and we don't knowingly collect their data. Family members under 13 should use the app only with a parent's supervision.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we'll update this page and the date at the top, and tell you in the app for important changes.</p>
+
+<h2 id="contact">Contact</h2>
+<p>MT-Innovations, Egypt · <a href="mailto:mt8innovations@gmail.com">mt8innovations@gmail.com</a> (<span class="mail">mt8innovations@gmail.com</span>)</p>
+</main>
+</body>
+</html>
