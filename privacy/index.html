@@ -40,7 +40,7 @@ html{scroll-padding-top:20px}
 <main class="wrap">
 <a class="back" href="/">← My Home App</a>
 <h1>My Home App privacy policy</h1>
-<p class="meta">Effective 30 December 2026 · Published by MT-Innovations</p>
+<p class="meta">Effective 1 January 2027 · Published by MT-Innovations</p>
 
 <nav class="scroll" aria-label="Sections">
 <a href="#summary">Summary</a><a href="#collect">What we collect</a><a href="#ai">Photo recognition</a><a href="#share">Who sees it</a><a href="#permissions">Permissions</a><a href="#delete-account">Delete your data</a><a href="#contact">Contact</a>
@@ -60,6 +60,7 @@ html{scroll-padding-top:20px}
 <tr><td>Your name, Google email address and account ID</td><td>To sign you in with Google, show your name to your family, and send and accept family invitations</td><td>Firebase Authentication and Firestore (Google Cloud)</td></tr>
 <tr><td>Items you add to shared sections</td><td>To keep your family's lists and reminders in sync on every member's phone</td><td>Your phone, and your family's space in Firestore</td></tr>
 <tr><td>Small photo previews of shared items (up to 480 pixels)</td><td>So family members can recognize shared items, such as where something is kept</td><td>Your family's space in Firestore</td></tr>
+<tr><td>Family messages and notifications you send in the app</td><td>To deliver them to the family members you choose</td><td>Your phone, the receivers' phones, and your family's space in Firestore</td></tr>
 <tr><td>Full photos, receipts and PDFs</td><td>To show them to you</td><td>Your phone only</td></tr>
 <tr><td>Location, only when you tap "I parked here"</td><td>To save where your car is and give you walking directions</td><td>Your phone, and Firestore only if you share the spot</td></tr>
 <tr><td>Documents: name, holder, number, expiry date and an optional photo</td><td>To remind you before passports, licenses and insurance expire</td><td>Your phone, and your family's space in Firestore unless you choose "Only me"</td></tr>
@@ -69,7 +70,7 @@ html{scroll-padding-top:20px}
 </tbody>
 </table>
 <p>If Android backup is turned on in your phone's settings, Android may save a copy of the app's data, including items that otherwise stay on your phone, in your own Google account, so you can restore it on a new phone. That copy is managed by Google under your account; we can't see it. You can turn it off in your phone's backup settings.</p>
-<p>We don't use advertising tools or the advertising ID, and we don't collect contacts, messages, call logs or browsing history.</p>
+<p>We don't use advertising tools or the advertising ID, and we don't collect your contacts, SMS or messages from other apps, call logs or browsing history.</p>
 
 <h2 id="ai">Photo recognition with Google Gemini</h2>
 <p>When you're online and "AI answers and scans" is on, photos you add in Find It, receipts and documents are sent to Google Gemini (through Firebase AI Logic) to recognize objects and read text such as totals and dates. The photo is used only to produce that answer, and the result is saved in the app. The app uses Google's paid Gemini service, under which Google does not use your content to improve its products.</p>
@@ -78,7 +79,7 @@ html{scroll-padding-top:20px}
 
 <h2 id="share">Who can see your data</h2>
 <ul>
-<li><b>Your family:</b> only the people you or your family owner invite by Gmail can see shared items. You can share a parking spot or Find It item with selected members only, or keep it to yourself.</li>
+<li><b>Your family:</b> only people invited to your family can see shared items. They join through a Gmail invitation, or through an invite link or code that the family owner then approves. You can share a parking spot or Find It item with selected members only, or keep it to yourself.</li>
 <li><b>Google:</b> stores and processes the data as our service provider (Firebase, Google Cloud and Gemini), under Google's terms and security.</li>
 <li><b>Nobody else.</b> We don't sell or rent your data, or share it for advertising. We'd disclose data only if required by law.</li>
 </ul>
